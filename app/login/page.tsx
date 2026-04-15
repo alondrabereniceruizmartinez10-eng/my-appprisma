@@ -1,0 +1,14 @@
+import SignInForm from "@/modules/auth/interface/LoginForm";
+
+export default function LoginPage() {
+  return (
+    <div className="min-h-screen flex items-center justify-center">
+      <div className="w-full max-w-md p-8 shadow-lg rounded-xl">
+        <h2 className="text-2xl font-bold mb-6 text-center">
+          Iniciar Sesión
+        </h2>
+        <SignInForm />
+      </div>
+    </div>
+  )
+}
